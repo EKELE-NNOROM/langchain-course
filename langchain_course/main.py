@@ -50,10 +50,10 @@ def main():
     # Alternative: local Ollama model
     llm = ChatOllama(temperature=0, model="gemma:2b")
 
-    # Compose pipeline: Prompt → LLM
+    # Compose pipeline/ LCEL chain: Prompt → LLM
     chain = summary_prompt_template | llm
 
-    # Execute pipeline
+    # Execute pipleine/ entire LCEL chain
     response = chain.invoke({"information": information})
 
     print(response.content)
