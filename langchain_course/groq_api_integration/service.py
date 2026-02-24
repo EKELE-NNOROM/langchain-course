@@ -5,7 +5,7 @@ Purpose
 -------
 Provides a higher-level API for the application to use.
 
-Why this is called a "convenience layer"
+Why this is called a "convenience layer" or "orchestration layer"
 ----------------------------------------
 It reduces repetitive wiring/configuration in your app code.
 

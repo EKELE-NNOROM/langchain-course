@@ -3,7 +3,7 @@ strategies.py
 
 Purpose
 -------
-Implements the Strategy pattern for "how we query the model".
+Implements the Strategy pattern for "how we query the model" - Prompt Behavior Layer.
 
 Why Strategy matters here
 -------------------------
