@@ -3,7 +3,7 @@ client.py
 
 Purpose
 -------
-Wraps the model and applies a Strategy to perform a query.
+Wraps the model and applies a Strategy to perform a query - Model Execution Layer.
 
 Responsibility
 --------------
